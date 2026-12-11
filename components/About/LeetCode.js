@@ -1,50 +1,39 @@
-import Link from 'next/link';
-import Image from 'next/image';
 
+import Link from 'next/link';
 
 export default function LeetcodeCard() {
+  const imageUrl =
+    'https://leetcard.jacoblin.cool/Samar3007?theme=light&font=Cutive%20Mono&ext=heatmap&cache=0';
+
   return (
     <div
       style={{
-        display: "flex",
-        justifyContent: "center",
-        alignItems: "center",
-        width: "100%",
-        marginTop: "10px",
-        padding: "0 1rem",
+        display: 'flex',
+        justifyContent: 'center',
+        width: '100%',
+        marginTop: '10px',
+        padding: '0 1rem',
       }}
     >
       <Link
         href="https://leetcode.com/Samar3007/"
         target="_blank"
         rel="noopener noreferrer"
-        style={{ textDecoration: "none", width: "100%", maxWidth: "700px" }}
+        style={{
+          width: '100%',
+          maxWidth: '700px',
+        }}
       >
-        <div
+        <img
+          src={imageUrl}
+          alt="LeetCode Statistics and Activity Heatmap"
           style={{
-            position: 'relative',
-            width: "100%",
-            aspectRatio: "3 / 2", // Keeps it proportional
-            overflow: "hidden",
-            borderRadius: "12px",
-            boxShadow: "0 4px 12px rgba(0, 0, 0, 0.1)",
-            transition: "transform 0.3s ease, box-shadow 0.3s ease",
-          }}
-          className="tech-icons leetcode-card"
-        >
-          <Image
-          src="https://leetcard.jacoblin.cool/Samar3007?theme=light&font=Cutive%20Mono&ext=heatmap&cache=0"
-          alt="Leetcode Stats"
-          priority={true}
-          fill
-          placeholder="blur"
-          blurDataURL="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQYV2P8//8/AwAI/AL+XjWbcwAAAABJRU5ErkJggg==" // 👈 tiny transparent blur
-          style={{
-            objectFit: "cover",
-            display: "block",
+            width: '100%',
+            height: 'auto',
+            display: 'block',
+            borderRadius: '12px',
           }}
         />
-        </div>
       </Link>
     </div>
   );
